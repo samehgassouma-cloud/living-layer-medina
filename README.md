@@ -35,6 +35,19 @@ no connection once loaded. Mail it, or put it behind a QR code at the entrance.
 **التنقّل** — فصول قابلة للنقر في الأسفل، حافّتان جانبيّتان تنقلبان مع اتجاه اللغة،
 سحب بالإصبع، سرد صوتي، وزرّ «↺ من البداية» لأنّ الزائر يأتي بعد الزائر.
 
+## رمز QR · QR code
+
+<img src="partage/qr_living-layer-medina.png" width="180" alt="QR">
+
+الرمز يفتح التجربة مباشرة. مستوى التصحيح **H** لأنّه ذاهب إلى الخارج، حيث الورق ينثني ويبهت.
+**عند الطباعة:** 2 × 2 سم على الأقلّ، وهامش أبيض لا يقلّ عن 1 سم من الجهات الأربع.
+
+Error correction **H** for outdoor print. Minimum 2 × 2 cm with a 1 cm white margin on all four sides.
+
+- `partage/qr_living-layer-medina.svg` — للطباعة بأيّ حجم · vector, any print size
+- `partage/qr_living-layer-medina.png` — للشاشات · screens
+- `partage/partage.html` — صفحة مشاركة ثلاثية اللغة · trilingual share page
+
 ## الملفّات · Fichiers · Files
 
 - `index.html` — المشغّل الكامل
