@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "slug": "el-qaws-medina",
+    "duration": 45,
+    "futureYear": 2027,
+    "createdFor": {
+      "ar": "القوس · المدينة العربية",
+      "fr": "L'arc · Médina arabe",
+      "en": "The arch · Arab Medina"
+    }
+  },
+  "projectName": {
+    "ar": "الطبقة الحيّة · المدينة العربية",
+    "fr": "Couche vivante · Médina arabe",
+    "en": "Living Layer · Arab Medina"
+  },
+  "blocks": [
+    {
+      "id": "hook",
+      "era": "invitation",
+      "start": 0,
+      "end": 5,
+      "ar": "الجميع يمرّ من القوس. قليلون من يدخلون معناه.",
+      "fr": "Tout le monde passe sous l'arc. Peu en saisissent le sens.",
+      "en": "Everyone passes under the arch. Few enter its meaning.",
+      "prompt": "Slow dolly-in along a narrow medina alley toward a lit horseshoe arch, warm raking light on the plaster, stone paving in shadow, shallow depth of field, 8K, cinematic, natural grain, no text, no logo",
+      "scene": "scenes/era-01-hook.jpg"
+    },
+    {
+      "id": "gesture",
+      "era": "invitation",
+      "start": 5,
+      "end": 10,
+      "ar": "خذ الهاتف. ثبّته على العقد.",
+      "fr": "Prends le téléphone. Cadre la clé de voûte.",
+      "en": "Take the phone. Hold it on the arch.",
+      "prompt": "Static waist-level shot, a hand raising a phone toward the keystone of a horseshoe arch, only the screen glow visible, background soft, dusk light, 8K, cinematic, natural grain, no text, no logo",
+      "scene": "scenes/era-02-gesture.jpg"
+    },
+    {
+      "id": "past",
+      "era": "past",
+      "start": 10,
+      "end": 20,
+      "ar": "وراء السقيفة كان حوش، ورواق، ويد تصنع.",
+      "fr": "Derrière le porche : un patio, un portique, une main qui fabrique.",
+      "en": "Behind the porch: a courtyard, a portico, a hand at work.",
+      "prompt": "Same arch, same angle, the passage opening onto a courtyard with a colonnaded riwaq, two seated artisans working low to the ground, warm dusk light and suspended dust, ochre palette, slow dolly through the arch, 8K, cinematic, heavy warm grain, no text, no logo",
+      "scene": "scenes/era-03-past.jpg"
+    },
+    {
+      "id": "present",
+      "era": "present",
+      "start": 20,
+      "end": 30,
+      "ar": "اليوم: الرطوبة في الحجر، والمارّة في الزقاق، والحرفيّ ما يزال على ثمانين مترًا في السوق.",
+      "fr": "Aujourd'hui : l'humidité dans la pierre, le flux dans la ruelle, l'artisan encore à quatre-vingts mètres dans le souk.",
+      "en": "Today: damp in the stone, traffic in the alley, the artisan still eighty metres into the souk.",
+      "prompt": "Same arch, same angle, flat midday light, damp bloom and salt staining the lower stone, passers-by crossing in motion blur, receding arches down the alley, cold grey palette, static camera, 8K, cinematic, sharp, no text, no logo",
+      "scene": "scenes/era-04-present.jpg"
+    },
+    {
+      "id": "future",
+      "era": "future",
+      "start": 30,
+      "end": 40,
+      "ar": "في 2027: المسار ربع ساعة داخل الأسوار، والدخول للجميع، والزخرفة تعود إلى اليد.",
+      "fr": "En 2027 : le parcours dure quinze minutes intra-muros, l'accès est pour tous, et le motif revient à la main.",
+      "en": "In 2027: fifteen minutes inside the walls, access for everyone, and the pattern returns to the hand.",
+      "prompt": "Same arch, same angle, blue-hour light with warm street lamps, a continuous marked path leading down the alley, level threshold, a woven panel resting against the wall, indigo and limestone palette, slow dolly forward, 8K, cinematic, light haze, no text, no logo",
+      "scene": "scenes/era-05-future.jpg"
+    },
+    {
+      "id": "signature",
+      "era": "signature",
+      "start": 40,
+      "end": 45,
+      "ar": "لم نُبدّل الحجر. أضفنا طبقة تُفهم بها المدينة.",
+      "fr": "Nous n'avons pas changé la pierre. Une couche fait lire la médina.",
+      "en": "We did not change the stone. We added a layer that reads the medina.",
+      "prompt": "Point-of-view shot, two hands holding a phone horizontally in a medina alley, the screen showing the same arch with a thin gold overlay and a glowing path, embroidered sleeve cuffs in frame, warm limestone walls, soft daylight, 8K, cinematic, natural grain, no text, no logo",
+      "scene": "scenes/era-06-signature.jpg"
+    }
+  ],
+  "signature": {
+    "ar": "لم نُبدّل الحجر. أضفنا طبقة تُفهم بها المدينة.",
+    "fr": "Nous n'avons pas changé la pierre. Une couche fait lire la médina.",
+    "en": "We did not change the stone. We added a layer that reads the medina."
+  },
+  "attribution": "الأستاذة سماح قسومة — مدرّبة دولية"
+}
